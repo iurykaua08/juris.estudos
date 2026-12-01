@@ -1,0 +1,28 @@
+@import "tailwindcss";
+
+@theme {
+  --color-navy-950: #0a1428;
+  --color-navy-900: #0f1e38;
+  --color-navy-800: #172a4a;
+  --color-navy-700: #22385e;
+  --color-gold-300: #e3cf9a;
+  --color-gold-400: #cfb36b;
+  --color-gold-500: #b08d3e;
+  --color-gold-600: #8f7130;
+  --color-paper: #f7f6f2;
+  --font-serif: Georgia, "Times New Roman", Cambria, serif;
+}
+
+html, body {
+  background: var(--color-paper);
+  color: #1f2937;
+}
+
+/* Impressão (Ctrl+P → Salvar como PDF) como alternativa ao botão de PDF */
+@media print {
+  .no-print { display: none !important; }
+  body { background: #fff; }
+  details { display: block; }
+  details > *:not(summary) { display: block !important; }
+  .print-break-avoid { break-inside: avoid; }
+}
