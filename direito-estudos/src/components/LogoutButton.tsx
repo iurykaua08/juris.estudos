@@ -12,6 +12,7 @@ export default function LogoutButton() {
   async function sair() {
     setSaindo(true);
     await createClient().auth.signOut();
+    navigator.serviceWorker?.controller?.postMessage({ type: "LIMPAR" });
     router.replace("/login");
     router.refresh();
   }
